@@ -11,3 +11,4 @@ def calculate_dot_product(vec1, vec2):
     """
     # Your code here
     return np.array([a*b for a,b in zip(vec1,vec2)]).sum()
+    # return np.dot(vec1, vec2)
